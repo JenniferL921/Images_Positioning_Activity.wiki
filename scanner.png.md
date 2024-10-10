@@ -1,2 +1,0 @@
-Welcome to the Images_Positioning_Activity wiki!
-![](https://lh3.googleusercontent.com/drive-storage/AJQWtBMyPOCdrkHhtCoTSyqS0R_5_VsenuYAzbUKR3wkU97CSx4Z0deHv9dnyg0d7loGxDuLyfq7b4bWdajgPl98eJN6YVcNhgi9wMo8hDPyFbXDUKs=w2976-h2054)
